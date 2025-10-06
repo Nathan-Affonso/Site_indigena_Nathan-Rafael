@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Página Conta</title>
+<link rel="stylesheet" href="estilo.css">
+</head>
+<style>
+/* ---------- RESET ---------- */
+*{margin:0;padding:0;box-sizing:border-box;}
+body{
+    font-family:Arial,Helvetica,sans-serif;
+    background:#f5e3c5;
+    color:#333;
+}
+
+/* ---------- TOPO ---------- */
+header{
+    background:#d48b2c;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:10px 20px;
+}
+nav{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+nav button,
+nav input{
+    border:none;
+    padding:8px 12px;
+    border-radius:8px;
+}
+nav input{
+    flex:1;
+    width:600px;
+}
+/* ---------- superiores ---------- */
+.botoes-superiores {
+    display: flex;
+    align-items: center;     /* alinha verticalmente */
+    gap: 20px;               /* espaço entre os botões */
+    margin-top: 30px;
+    margin-left: 10px;
+}
+
+.bolinha {
+    background-color: rgba(255, 237, 205, 1);
+    padding: 10px 20px;
+    border-radius: 50%;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+    width: 100px;
+    height: 100px;
+    text-align: center;
+    border-style: solid;
+    border-color: #000000;
+    border-width: 5px;
+}
+.cara{
+    margin-top: 12px;
+    margin-left: 2px;
+}
+/* ---------- PRODUTOS ---------- */
+.lista-produtos{
+    display: grid;
+    gap: 50px;
+    /* margin-left: 150px; */
+    margin-top: -70px;
+    justify-content: center;
+}
+/*-----------bloquitos------------*/
+.produto{
+    background:rgba(231, 179, 128, 1);
+    border-radius:12px;
+    box-shadow:0 2px 5px rgba(0,0,0,.1);
+    height: 40px;
+    width: 330px;
+    display: flex;                   /* Torna um flex container */
+    justify-content: center;        /* Centraliza horizontalmente */
+    align-items: center; 
+}
+/*-----------fim dos bloquitos------------*/
+.produto img{
+    width:100%;
+    display:block;
+}
+@media (max-width:860px){
+    /* ---------- RESET ---------- */
+*{margin:0;padding:0;box-sizing:border-box;}
+body{
+    font-family:Arial,Helvetica,sans-serif;
+    background:#f5e3c5;
+    color:#333;
+}
+
+/* ---------- TOPO ---------- */
+header{
+    background:#d48b2c;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:10px 20px;
+    width: 860px;
+}
+nav{
+    display:flex;
+    align-items:center;
+    gap:5px;
+}
+nav button,
+nav input{
+    border:none;
+    padding:8px 12px;
+    border-radius:8px;
+}
+nav input{
+    flex:1;
+    width:100px;
+}
+/* ---------- superiores ---------- */
+.botoes-superiores {
+    display: flex;
+    align-items: center;     /* alinha verticalmente */
+    gap: 20px;               /* espaço entre os botões */
+    margin-top: 30px;
+    margin-left: 10px;
+}
+
+.bolinha {
+    background-color: rgba(255, 237, 205, 1);
+    padding: 10px 20px;
+    border-radius: 50%;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+    width: 100px;
+    height: 100px;
+    text-align: center;
+    border-style: solid;
+    border-color: #000000;
+    border-width: 5px;
+}
+.cara{
+    margin-top: 12px;
+    margin-left: 2px;
+}
+/* ---------- PRODUTOS ---------- */
+.lista-produtos{
+    display: grid;
+    gap: 50px;
+    /* margin-left: 150px; */
+    margin-top: 70px;
+    justify-content: center;
+}
+/*-----------bloquitos------------*/
+.produto{
+    background:rgba(231, 179, 128, 1);
+    border-radius:12px;
+    box-shadow:0 2px 5px rgba(0,0,0,.1);
+    height: 40px;
+    width: 330px;
+    display: flex;                   /* Torna um flex container */
+    justify-content: center;        /* Centraliza horizontalmente */
+    align-items: center; 
+}
+/*-----------fim dos bloquitos------------*/
+.produto img{
+    width:100%;
+    display:block;
+}
+}
+</style>
+<body>
+<header>
+    <nav aria-label="Menu principal">
+        <button><a href="1home.html">🏠 Início </a></button>
+        <button><a href="2mercadin.html">🏪 mercado </a></button>
+        <button><a href="3carrinhos.html">🛒 Carrinho </a></button>
+        <input type="search" placeholder="pesquisar" aria-label="Pesquisar produtos">
+    </nav>
+    <nav aria-label="Ações da conta">
+        <button><a href="7notificações.html">🔔 Notificações</a></button>
+        <button>👤 Conta</button>
+        <button><a href="1,5.config.html">⚙️ Configurações</a></button>
+    </nav>
+</header>
+
+<main>
+    <section class="botoes-superiores" aria-label="Informações da conta">
+        <figure class="bolinha">
+            <figcaption class="cara" aria-hidden="true"><h1>👤</h1></figcaption>
+        </figure>
+        <h2>Conta</h2>
+    </section>
+
+    <section class="lista-produtos" aria-label="Opções da conta">
+        <article class="produto"><h3>💼💵 Saldo</h3></article>
+        <article class="produto"><h3>👤 Troca de conta</h3></article>
+        <article class="produto"><h3>💳 Cartões</h3></article>
+        <article class="produto"><h3>🎁 Presentes já recebidos</h3></article>
+        <article class="produto"><h3>⭐ Avaliar</h3></article>
+    </section>
+</main>
+
+<footer>
+    <p>&copy; 2025 Loja Indígena</p>
+</footer>
+</body>
+</html>

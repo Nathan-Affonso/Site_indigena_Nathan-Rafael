@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    /* ---------- RESET ---------- */
+*{margin:0;padding:0;box-sizing:border-box;}
+body{
+    font-family:Arial,Helvetica,sans-serif;
+    background:#f5e3c5;
+    color:#333;
+}
+
+/* ---------- TOPO ---------- */
+header{
+    background:#d48b2c;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:10px 20px;
+}
+nav{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+nav button,
+nav input{
+    border:none;
+    padding:8px 12px;
+    border-radius:8px;
+}
+nav input{
+    flex:1;
+    width:600px;
+}
+.texto1{
+    margin-left: auto;
+    margin-top: 30px;
+}
+.texto3{
+    margin-top: 200px;
+}
+@media (max-width: 860px){
+       /* ---------- RESET ---------- */
+    *{margin:0;padding:0;box-sizing:border-box;}
+body{
+    font-family:Arial,Helvetica,sans-serif;
+    background:#f5e3c5;
+    color:#333;
+}
+
+/* ---------- TOPO ---------- */
+header{
+    background:#d48b2c;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:10px 20px;
+    width: 860px;
+}
+nav{
+    display:flex;
+    align-items:center;
+    gap:5px;
+}
+nav button,
+nav input{
+    border:none;
+    padding:8px 12px;
+    border-radius:8px;
+}
+nav input{
+    flex:1;
+    width:100px;
+}
+.texto1{
+    margin-left: -200px;
+    margin-top: 30px;
+}
+.texto3{
+    margin-top: 200px;
+} 
+}
+</style>
+<body>
+<header>
+    <nav aria-label="Menu principal">
+        <button><a href="1home.html">🏠 Início</a></button>
+        <button><a href="2mercadin.html">🏪 mercado </a></button>
+        <button><a href="3carrinhos.html">🛒 Carrinho </a></button>
+        <input type="search" placeholder="pesquisar" aria-label="Pesquisar produtos">
+    </nav>
+    <nav aria-label="Ações da conta">
+        <button>🔔 Notificações</button>
+        <button><a href="4conta.html">👤 Conta</a></button>
+        <button><a href="1,5.config.html">⚙️ Configurações</a></button>
+    </nav>
+</header>
+<center>
+    <main>
+        <h1 class="texto1">🔔 Notificações</h1>
+        <h3 class="texto3">Você não possui notificações pendentes no momento</h3>
+    </main>
+</center>
+</body>
+</html>

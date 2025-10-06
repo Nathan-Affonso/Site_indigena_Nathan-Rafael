@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Página Carrinho</title>
+<link rel="stylesheet" href="estilo.css">
+</head>
+<style>
+/* ---------- RESET ---------- */
+*{margin:0;padding:0;box-sizing:border-box;}
+body{
+    font-family:Arial,Helvetica,sans-serif;
+    background:#f5e3c5;
+    color:#333;
+}
+
+/* ---------- TOPO ---------- */
+header{
+    background:#d48b2c;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:10px 20px;
+}
+nav{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+nav button,
+nav input{
+    border:none;
+    padding:8px 12px;
+    border-radius:8px;
+}
+nav input{
+    flex:1;
+    width:600px;
+}
+/* ---------- superiores ---------- */
+.botoes-superiores {
+    display: flex;
+    align-items: center;     /* alinha verticalmente */
+    gap: 20px;               /* espaço entre os botões */
+    margin-top: 30px;
+    margin-left: 10px;
+    width: 99%;
+    border-radius: 10px;
+}
+
+.carrinho {
+    background-color: #ffffff;
+    padding: 10px 20px;
+    border-radius: 8px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+    width: 100px;
+    text-align: center;
+}
+/* ---------- PRODUTOS ---------- */
+.lista-produtos{
+    display: grid;
+    gap: 50px;
+    margin-left: 150px;
+    margin-top: 70px;
+}
+/*-----------bloquitos------------*/
+.produto{
+    background:#f08a1d;
+    border-radius:12px;
+    box-shadow:0 2px 5px rgba(0,0,0,.1);
+    height: 150px;
+    width: 330px;
+}
+/*-----------fim dos bloquitos------------*/
+.produto img{
+    width:100%;
+    display:block;
+}
+@media (max-width: 860px){
+    /* ---------- RESET ---------- */
+*{margin:0;padding:0;box-sizing:border-box;}
+body{
+    font-family:Arial,Helvetica,sans-serif;
+    background:#f5e3c5;
+    color:#333;
+}
+
+/* ---------- TOPO ---------- */
+header{
+    background:#d48b2c;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:10px 20px;
+    width: 860px;
+}
+nav{
+    display:flex;
+    align-items:center;
+    gap:-5px;
+}
+nav button,
+nav input{
+    border:none;
+    padding:8px 12px;
+    border-radius:8px;
+}
+nav input{
+    flex:1;
+    width:100px;
+}
+/* ---------- superiores ---------- */
+.botoes-superiores {
+    display: flex;
+    align-items: center;     /* alinha verticalmente */
+    gap: 20px;               /* espaço entre os botões */
+    margin-top: 30px;
+    margin-left: 10px;
+    width: 90%;
+    border-radius: 10px;
+}
+
+.carrinho {
+    background-color: #ffffff;
+    padding: 10px 20px;
+    border-radius: 8px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+    width: 100px;
+    text-align: center;
+}
+/* ---------- PRODUTOS ---------- */
+.lista-produtos{
+    display: grid;
+    gap: 50px;
+    margin-left: 150px;
+    margin-top: 70px;
+}
+/*-----------bloquitos------------*/
+.produto{
+    background:#f08a1d;
+    border-radius:12px;
+    box-shadow:0 2px 5px rgba(0,0,0,.1);
+    height: 150px;
+    width: 330px;
+}
+/*-----------fim dos bloquitos------------*/
+.produto img{
+    width:100%;
+    display:block;
+}
+}
+</style>
+<body>
+<header>
+    <nav aria-label="Menu principal">
+        <button><a href="1home.html">🏠 Início </a></button>
+        <button><a href="2mercadin.html">🏪 mercado </a></button>
+        <button>🛒 Carrinho</button>
+        <input type="search" placeholder="pesquisar" aria-label="Pesquisar produtos">
+    </nav>
+    <nav aria-label="Ações da conta">
+        <button><a href="7notificações.html">🔔 Notificações</a></button>
+        <button><a href="4conta.html">👤 Conta</a></button>
+        <button><a href="1,5.config.html">⚙️ Configurações</a></button>
+    </nav>
+</header>
+
+<main>
+    <header class="botoes-superiores">
+        <div class="carrinho"><h1 aria-hidden="true">🛒</h1></div>
+        <h2>Meu Carrinho</h2>
+    </header>
+
+    <section class="lista-produtos" aria-label="Itens no carrinho">
+        <article class="produto"><img src="produto1.png" alt="Produto 1"></article>
+        <article class="produto"><img src="produto2.png" alt="Produto 2"></article>
+    </section>
+</main>
+
+<footer>
+    <p>&copy; 2025 Loja Indígena</p>
+</footer>
+</body>
+</html>

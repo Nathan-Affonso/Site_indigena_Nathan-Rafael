@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Página Principal</title>
+<link rel="stylesheet" href="estilo.css">
+<style>
+/* ---------- RESET ---------- */
+*{margin:0;padding:0;box-sizing:border-box;}
+body{
+    font-family:Arial,Helvetica,sans-serif;
+    background:#f5e3c5;
+    color:#333;
+}
+
+/* ---------- TOPO ---------- */
+header{
+    background:#d48b2c;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:10px 20px;
+}
+nav{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+nav button,
+nav input{
+    border:none;
+    padding:8px 12px;
+    border-radius:8px;
+}
+nav input{
+    flex:1;
+    width:600px;
+}
+
+/* ---------- BANNER PRINCIPAL ---------- */
+#banner-principal{
+    background:#fff;
+    margin:20px auto;
+    width:600px;
+    height: 200px;
+    margin-top: 30px;
+    border-radius:15px;
+    overflow:hidden;
+    text-align:center;
+    padding:10px;
+}
+#banner-principal img{
+    width:100%;
+    border-radius:10px;
+}
+
+/* ---------- CATEGORIAS ---------- */
+#categorias{
+    display:flex;
+    justify-content:center;
+    gap:80px;
+    margin:20px auto;
+    max-width:900px;
+}
+.item-categoria{
+    text-align:center;
+    width:100px;
+}
+.item-categoria img{
+    width:100px;
+    height:100px;
+    border-radius:20%;
+    background:#fff;
+    padding:8px;
+}
+
+/*customização individual*/
+#cat1{background:none;}     /* Categoria 1 */
+#cat2{background:none;}     /* Categoria 2 */
+#cat3{background:none;}     /* Categoria 3 */
+#cat4{background:none;}     /* Categoria 4 */
+
+/* ---------- BANNER SECUNDÁRIO ---------- */
+#banner-indigena{
+    display:flex;
+    justify-content:center;
+    margin:30px 0;
+}
+#banner-indigena img{
+    max-width:600px;
+    width:90%;
+    border-radius:12px;
+}
+
+/* ---------- PRODUTOS ---------- */
+#explorar {
+    max-width: 1000px;
+    margin: 0 auto 40px auto; /* centraliza horizontalmente */
+    padding: 0 20px;
+    text-align: center;       /* centraliza o título */
+}
+
+.lista-produtos {
+    display: flex;
+    flex-wrap: wrap;          /* quebra linha se não couber */
+    justify-content: center;  /* centraliza os blocos */
+    gap: 40px;                /* espaço entre os produtos */
+}
+
+.produto {
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 2px 5px rgba(0,0,0,.1);
+    width: 150px;
+    height: 150px;
+    display: flex;
+    align-items: center;      /* centraliza o conteúdo verticalmente */
+    justify-content: center;  /* centraliza horizontalmente */
+}
+
+.produto img {
+    width: 100%;
+    display: block;
+}
+
+
+/* RESPONSIVIDADE DO SITE */
+@media (max-width: 860px) {
+    *{margin:0;padding:0;box-sizing:border-box;}
+body{
+    font-family:Arial,Helvetica,sans-serif;
+    background:#f5e3c5;
+    color:#333;
+}
+
+/* ---------- TOPO ---------- */
+header {
+    background: #d48b2c;
+    display: flex; /* Corrige o uso de justify-content e align-items */
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    width: 100vw; /* ou use 100% */
+    box-sizing: border-box; /* para o padding não passar do limite */
+}
+nav{
+    display:flex;
+    align-items:center;
+    gap: 5px;
+}
+nav button,
+nav input{
+    border:none;
+    padding:8px 12px;
+    border-radius:8px;
+}
+nav input{
+    flex:1;
+    width:100px;
+}
+
+/* ---------- BANNER PRINCIPAL ---------- */
+#banner-principal{
+    background:#fff;
+    margin:20px auto;
+    width:400px;
+    height: 200px;
+    margin-top: 30px;
+    border-radius:15px;
+    overflow:hidden;
+    text-align:center;
+    padding:10px;
+}
+#banner-principal img{
+    width:100%;
+    border-radius:10px;
+}
+
+/* ---------- CATEGORIAS ---------- */
+#categorias{
+    display:flex;
+    justify-content:center;
+    gap:40px;
+    margin:20px auto;
+    max-width:900px;
+}
+.item-categoria{
+    text-align:center;
+    width:100px;
+}
+.item-categoria img{
+    width:100px;
+    height:100px;
+    border-radius:20%;
+    background:#fff;
+    padding:8px;
+}
+
+/* ---------- BANNER SECUNDÁRIO ---------- */
+#banner-indigena{
+    display:flex;
+    justify-content:center;
+    margin:30px 0;
+}
+#banner-indigena img{
+    max-width:600px;
+    width:90%;
+    border-radius:12px;
+}
+
+/* ---------- PRODUTOS ---------- */
+#explorar {
+    max-width: 1000px;
+    margin: 0 auto 40px auto;
+    padding: 0 20px;
+    text-align: center;
+}
+
+.lista-produtos {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+
+.produto {
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 2px 5px rgba(0,0,0,.1);
+    width: 150px;
+    height: 150px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.produto img {
+    width: 100%;
+    display: block;
+}
+}
+</style>
+</head>
+
+<body>
+<header>
+    <nav aria-label="Menu principal">
+        <button>🏠 Início</button>
+        <button><a href="2mercadin.html">🏪 mercado </a></button>
+        <button><a href="3carrinhos.html">🛒 Carrinho </a></button>
+        <input type="search" placeholder="pesquisar" aria-label="Pesquisar produtos">
+    </nav>
+    <nav aria-label="Ações da conta">
+        <button><a href="7notificações.html">🔔 Notificações</a></button>
+        <button><a href="4conta.html">👤 Conta</a></button>
+        <button><a href="1,5.config.html">⚙️ Configurações</a></button>
+    </nav>
+</header>
+
+<main>
+    <figure id="banner-principal">
+        <img src="banner.png" alt="7 de setembro, dia da independência no Brasil">
+    </figure>
+
+    <section id="categorias" aria-label="Categorias de produtos">
+        <article class="item-categoria" id="cat1">
+            <img src="acessorios.png" alt="Acessórios">
+            <a href="Categoria1.html">Categoria 1</a>
+        </article>
+        <article class="item-categoria" id="cat2">
+            <img src="cestos.png" alt="Cestos">
+            <a href="Categoria2.html">Categoria 2</a>
+        </article>
+        <article class="item-categoria" id="cat3">
+            <img src="cocares.png" alt="Cocares">
+            <a href="Categoria3.html">Categoria 3</a>
+        </article>
+        <article class="item-categoria" id="cat4">
+            <img src="ceramica.png" alt="Cerâmica">
+            <a href="Categoria4.html">Categoria 4</a>
+        </article>
+    </section>
+
+    <section id="banner-indigena" aria-label="Banner dos povos indígenas">
+        <figure>
+            <img src="banner-indigena.png" alt="Banner dos povos indígenas">
+        </figure>
+    </section>
+
+    <section id="explorar" aria-label="Produtos em destaque">
+        <h2>Explorar</h2>
+        <div class="lista-produtos">
+            <article class="produto"><img src="produto1.png" alt="Produto 1"></article>
+            <article class="produto"><img src="produto2.png" alt="Produto 2"></article>
+            <article class="produto"><img src="produto3.png" alt="Produto 3"></article>
+            <article class="produto"><img src="produto4.png" alt="Produto 4"></article>
+            <article class="produto"><img src="produto5.png" alt="Produto 5"></article>
+            <article class="produto"><img src="produto6.png" alt="Produto 6"></article>
+            <article class="produto"><img src="produto7.png" alt="Produto 7"></article>
+            <article class="produto"><img src="produto8.png" alt="Produto 8"></article>
+            <article class="produto"><img src="produto9.png" alt="Produto 9"></article>
+            <article class="produto"><img src="produto10.png" alt="Produto 10"></article>
+            <article class="produto"><img src="produto11.png" alt="Produto 11"></article>
+            <article class="produto"><img src="produto12.png" alt="Produto 12"></article>
+            <article class="produto"><img src="produto13.png" alt="Produto 13"></article>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>&copy; 2025 Loja Indígena</p>
+</footer>
+</body>
+</html>

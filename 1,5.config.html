@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Conta</title>
+<style>
+/* ---------- RESET ---------- */
+*{margin:0;padding:0;box-sizing:border-box;}
+body{
+    font-family:Arial,Helvetica,sans-serif;
+    background:#f5e3c5;
+    color:#333;
+}
+
+/* ---------- TOPO ---------- */
+header{
+    background:#d48b2c;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:10px 20px;
+}
+nav{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+nav button,
+nav input{
+    border:none;
+    padding:8px 12px;
+    border-radius:8px;
+}
+nav input{
+    flex:1;
+    width:600px;
+}
+/* ---------- superiores ---------- */
+/* ---------- PRODUTOS ---------- */
+.lista-produtos{
+    display: grid;
+    gap: 50px;
+    /* margin-left: 150px; */
+    margin-top: 40px;
+    justify-content: center;
+}
+/*-----------bloquitos------------*/
+.produto{
+    background:rgba(179, 153, 110, 1);
+    border-radius:12px;
+    box-shadow:0 2px 5px rgba(0,0,0,.1);
+    height: 40px;
+    width: 330px;
+    display: flex;                   /* Torna um flex container */
+    justify-content: center;        /* Centraliza horizontalmente */
+    align-items: center; 
+}
+.lista-produtos .produto:first-child {
+    background: linear-gradient(to right, #dabe91,#ac9877, #644e2b);
+}
+.blocos{
+    display: flex;
+    gap: 250px;
+    margin-left: 12px;
+}
+/*-----------fim dos bloquitos------------*/
+/* RESPONSIVIDADE DO SITE */
+@media (max-width: 860px){
+   /* ---------- RESET ---------- */
+*{margin:0;padding:0;box-sizing:border-box;}
+body{
+    font-family:Arial,Helvetica,sans-serif;
+    background:#f5e3c5;
+    color:#333;
+}
+
+/* ---------- TOPO ---------- */
+header{
+    background:#d48b2c;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:10px 20px;
+    width: 860px;
+}
+nav{
+    display:flex;
+    align-items:center;
+    gap:5px;
+}
+nav button,
+nav input{
+    border:none;
+    padding:8px 12px;
+    border-radius:8px;
+}
+nav input{
+    flex:1;
+    width:100px;
+}
+/* ---------- superiores ---------- */
+/* ---------- PRODUTOS ---------- */
+.lista-produtos{
+    display: grid;
+    gap: 50px;
+    /* margin-left: 150px; */
+    margin-top: 40px;
+    justify-content: center;
+}
+/*-----------bloquitos------------*/
+.produto{
+    background:rgba(179, 153, 110, 1);
+    border-radius:12px;
+    box-shadow:0 2px 5px rgba(0,0,0,.1);
+    height: 40px;
+    width: 330px;
+    display: flex;                   /* Torna um flex container */
+    justify-content: center;        /* Centraliza horizontalmente */
+    align-items: center; 
+}
+.lista-produtos .produto:first-child {
+    background: linear-gradient(to right, #dabe91,#ac9877, #644e2b);
+}
+.blocos{
+    display: flex;
+    gap: 250px;
+    margin-left: 12px;
+} 
+}
+</style>
+</head>
+
+<body>
+<header>
+    <nav aria-label="Menu principal">
+        <button><a href="1home.html">🏠 Início</a></button>
+        <button><a href="2mercadin.html">🏪 mercado </a></button>
+        <button><a href="3carrinhos.html">🛒 Carrinho </a></button>
+        <input type="search" placeholder="pesquisar" aria-label="Pesquisar produtos">
+    </nav>
+    <nav aria-label="Ações da conta">
+        <button><a href="7notificações.html">🔔 Notificações</a></button>
+        <button><a href="4conta.html">👤 Conta</a></button>
+        <button><a href="1,5.config.html">⚙️ Configurações</a></button>
+    </nav>
+</header>
+<main>
+    <div class="lista-produtos">
+        <div class="produto">👁️ modo</div>
+          <div class="blocos"><h1>▢</h1><h1>▢</h1></div>
+        <div class="produto">🏠 Endereços</div>
+        <div class="produto">👤 Dados pessoais</div>
+        <div class="produto">📞 Telefone</div>
+        <div class="produto">🎧 Central de atendimento</div>
+        <div class="produto">↗↙ Devoluções</div>
+    </div>
+</main>
+
+<footer>
+    Copyright © 2025 todos os direitos reservados
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+<style>
+body{
+    background-color: rgb(218, 211, 199);
+}
+.bloco1 {
+    width: 600px;
+    height: 300px;
+    background-color: rgba(183, 156, 107, 1);
+    border-radius: 12px;
+    display: flex;                /* alinha conteúdo dentro também */
+    justify-content: center;
+    align-items: center;
+    margin-top: 170px;
+}
+.principal{
+    margin-top: 50px;
+}
+.inform{
+    background-color: rgba(217, 217, 217, 1);
+    border-radius: 20px;
+    width: 200px;
+    height: 20px;
+}
+.botao{
+    margin-top: 5px;
+    border-radius: 10px;
+}
+@media (max-width:700px){
+    .bloco1 {
+    width: 500px;
+    height: 300px;
+    background-color: rgba(183, 156, 107, 1);
+    border-radius: 12px;
+    display: flex;                /* alinha conteúdo dentro também */
+    justify-content: center;
+    align-items: center;
+    margin-top: 170px;
+}
+.principal{
+    margin-top: 50px;
+}
+.inform{
+    background-color: rgba(217, 217, 217, 1);
+    border-radius: 20px;
+    width: 200px;
+    height: 20px;
+}
+.botao{
+    margin-top: 5px;
+    border-radius: 10px;
+}
+}
+</style>
+</head>
+<body>
+<center>
+<div class="bloco1">
+ <main class="principal">
+    <img src="logo.png" alt="Logo do site">
+    <h1>Bem Vindo</h1>
+    <p>Insira seu login e senha para prosseguir</p>
+
+
+
+    <form>
+        <div>
+            <label for="email"></label>
+            <input class="inform" type="email" id="email" name="email" placeholder="E-mail">
+        </div>
+        
+        <div>
+            <label for="senha"></label>
+            <input class="inform" type="password" id="senha" name="senha" placeholder="Senha">
+        </div>
+        
+        <button class="botao" type="submit"><a href="1home.html">Login</a></button>
+    </form>
+ 
+    <p>Não tem uma conta? <a href="6cadastro.html">Cadastre-se aqui</a></p>
+
+ </main>
+
+</div>
+</center>
+</body>
+</html>
